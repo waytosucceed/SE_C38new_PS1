@@ -1,0 +1,231 @@
+{
+  "heading": "3D Shapes",
+  "topics": [
+    {
+      "heading": "3D Shapes",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "Identify the number of faces in the shape shown below.<br><img width='40%' src='./assests/images/question/1.png'>",
+          "options": [
+            { "text": "5" },
+            { "text": "6" },
+            { "text": "7" },
+            { "text": "8" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 2,
+          "question": "Identify the base of the following 3D shape.<br><img width='40%' src='./assests/images/question/2.png'>",
+          "options": [
+            { "text": "Triangle" },
+            { "text": "Hexagon" },
+            { "text": "Pentagon" },
+            { "text": "Rectangle" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 3,
+          "question": "How many faces are there in the given solid?<br><img width='40%' src='./assests/images/question/3.png'>",
+          "options": [
+            { "text": "7" },
+            { "text": "6" },
+            { "text": "8" },
+            { "text": "9" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 4,
+          "question": "Identify the base of the given 3D shape.<br><img width='40%' src='./assests/images/question/4.png'>",
+          "options": [
+            { "text": "Triangle" },
+            { "text": "Parallelogram" },
+            { "text": "Trapezium" },
+            { "text": "Square" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 5,
+          "question": "Identify the number of faces the given shape has.<br><img width='40%' src='./assests/images/question/5.png'>",
+          "options": [
+            { "text": "13" },
+            { "text": "12" },
+            { "text": "11" },
+            { "text": "10" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 6,
+          "question": "Count the number of vertices present in the shape below.<br><img width='40%' src='./assests/images/question/6.png'>",
+          "options": [
+            { "text": "0" },
+            { "text": "1" },
+            { "text": "2" },
+            { "text": "3" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 7,
+          "question": "What is the shape of the cross-section when the given 3D shape is cut vertically?<br><img width='40%' src='./assests/images/question/7.png'>",
+          "options": [
+            { "text": "Circle" },
+            { "text": "Rectangle" },
+            { "text": "Triangle" },
+            { "text": "Square" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 8,
+          "question": "If the given shape is sliced parallel to its base, what shape will the cross-section be?<br><img width='40%' src='./assests/images/question/8.png'>",
+          "options": [
+            { "text": "Scalene triangle" },
+            { "text": "Right triangle" },
+            { "text": "Rectangle" },
+            { "text": "Parallelogram" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 9,
+          "question": "The shape given below has how many rectangular faces?<br><img width='40%' src='./assests/images/question/9.png'>",
+          "options": [
+            { "text": "10" },
+            { "text": "7" },
+            { "text": "5" },
+            { "text": "3" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 10,
+          "question": "If the given solid is sliced parallel to its base, what shape will the cross-section be?<br><img width='40%' src='./assests/images/question/10.png'>",
+          "options": [
+            { "text": "Pentagon" },
+            { "text": "Hexagon" },
+            { "text": "Parallelogram" },
+            { "text": "Square" }
+          ],
+          "answer": 0
+        },
+        {
+    "questionNo": 11,
+    "question": "A mathematics club is checking if some shapes are valid polyhedra. Which of the following triples (F, V, E) satisfy Euler’s formula?",
+    "options": [
+      { "text": "F=6, V=8, E=12" },
+      { "text": "F=8, V=10, E=16" },
+      { "text": "F=12, V=20, E=30" },
+      { "text": "All of these" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": "A game designer makes a fantasy dice with 20 faces and 30 edges. How many vertices it must have?",
+    "options": [
+      { "text": "12" },
+      { "text": "14" },
+      { "text": "16" },
+      { "text": "10" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "A cube has 6 faces, 8 vertices, and 12 edges. Now suppose we try to design a “new shape” with 6 faces, 10 vertices, and 12 edges. Is this possible?",
+    "options": [
+      { "text": "Yes, it is possible" },
+      { "text": "No, it is not possible" },
+      { "text": "Can’t tell" },
+      { "text": "None of these" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "A company is building a museum which resembles a polyhedron. The engineer claims it has 32 faces, 60 edges, and 30 vertices. Is the engineer correct?",
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" },
+      { "text": "Can’t tell" },
+      { "text": "None of these" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "A teacher writes some numbers on the board and asks which could represent a polyhedron:<ol style='text-align:start'><li>F=4, V=6, E=8</li><li>F=12, V=8, E=18</li><li>F=10, V=20, E=30</li><li>F=5, V=5, E=8</li></ol>Which options are correct?",
+    "options": [
+      { "text": "1 and 4" },
+      { "text": "2 and 3" },
+      { "text": "3 only" },
+      { "text": "1, 2, and 4" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 16,
+    "question": "A boy is playing with building blocks. He makes a solid that has 9 vertices and 15 edges. How many faces will it have?",
+    "options": [
+      { "text": "6" },
+      { "text": "7" },
+      { "text": "8" },
+      { "text": "9" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": "An architect is building a roof model. The shape has 8 vertices and 12 edges. He wants to know which polyhedron it is.",
+    "options": [
+      { "text": "Triangular Prism" },
+      { "text": "Square Pyramid" },
+      { "text": "Rectangular Prism" },
+      { "text": "Pentagonal Pyramid" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "A jeweler carves a gem with 6 faces and 9 edges. He is trying to identify the solid.",
+    "options": [
+      { "text": "Triangular Prism" },
+      { "text": "Tetrahedron" },
+      { "text": "Square Pyramid" },
+      { "text": "Hexagonal Prism" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "A builder is modeling a small tent in the shape of a polyhedron. It has 5 faces and 5 vertices. Which polyhedron is it?",
+    "options": [
+      { "text": "Square Pyramid" },
+      { "text": "Pentagonal Pyramid" },
+      { "text": "Triangular Prism" },
+      { "text": "Tetrahedron" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "A scientist is studying a crystal structure. It has 12 edges and 6 faces. What shape is this solid?",
+    "options": [
+      { "text": "Square Pyramid" },
+      { "text": "Octagonal Prism" },
+      { "text": "Pentagonal Prism" },
+      { "text": "Cube" }
+    ],
+    "answer": 3
+  }
+      ]
+       
+    }
+  ]
+}
